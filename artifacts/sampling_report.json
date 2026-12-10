@@ -1,0 +1,95 @@
+{
+  "target_total": 520000,
+  "attack_cap": 150000,
+  "normal_min": 200000,
+  "sample_total": 520000,
+  "n_attacks": 260411,
+  "n_normal": 259589,
+  "attack_share": 0.5008,
+  "plan": [
+    {
+      "index": "Bot",
+      "available": 736,
+      "sampled": 736,
+      "kept_%": 100.0,
+      "share_in_sample_%": 0.14
+    },
+    {
+      "index": "Brute Force",
+      "available": 6933,
+      "sampled": 6933,
+      "kept_%": 100.0,
+      "share_in_sample_%": 1.33
+    },
+    {
+      "index": "DDoS",
+      "available": 95144,
+      "sampled": 95144,
+      "kept_%": 100.0,
+      "share_in_sample_%": 18.3
+    },
+    {
+      "index": "DoS",
+      "available": 171634,
+      "sampled": 150000,
+      "kept_%": 87.4,
+      "share_in_sample_%": 28.85
+    },
+    {
+      "index": "Normal",
+      "available": 1432904,
+      "sampled": 259589,
+      "kept_%": 18.12,
+      "share_in_sample_%": 49.92
+    },
+    {
+      "index": "PortScan",
+      "available": 7598,
+      "sampled": 7598,
+      "kept_%": 100.0,
+      "share_in_sample_%": 1.46
+    }
+  ],
+  "splits": {
+    "train": 364000,
+    "val": 78000,
+    "test": 78000,
+    "test_natural": 237507
+  },
+  "split_by_type": {
+    "train": {
+      "Normal": 181712,
+      "DoS": 105000,
+      "DDoS": 66601,
+      "PortScan": 5319,
+      "Brute Force": 4853,
+      "Bot": 515,
+      "TOTAL": 364000
+    },
+    "val": {
+      "Normal": 38938,
+      "DoS": 22500,
+      "DDoS": 14272,
+      "PortScan": 1139,
+      "Brute Force": 1040,
+      "Bot": 111,
+      "TOTAL": 78000
+    },
+    "test": {
+      "Normal": 38939,
+      "DoS": 22500,
+      "DDoS": 14271,
+      "PortScan": 1140,
+      "Brute Force": 1040,
+      "Bot": 110,
+      "TOTAL": 78000
+    }
+  },
+  "natural_normal_share": 0.8355,
+  "natural_extra_normal": 159507,
+  "leak_check": {
+    "train∩val": 0,
+    "train∩test": 0,
+    "val∩test": 0
+  }
+}

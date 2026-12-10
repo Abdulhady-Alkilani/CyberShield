@@ -1,0 +1,14 @@
+{
+  "selected": "XGBoost",
+  "runner_up": "LightGBM",
+  "diff_macro_f1": 0.0009131432539941642,
+  "criteria_met": [
+    "Random Forest",
+    "XGBoost",
+    "LightGBM",
+    "CNN-1D"
+  ],
+  "fpr_max": 0.02,
+  "gap_max": 0.02,
+  "fpr_metric": "nat_bin_fpr"
+}

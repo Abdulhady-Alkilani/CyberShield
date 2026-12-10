@@ -1,0 +1,12 @@
+{
+  "python": "3.13.18",
+  "pandas": "2.2.3",
+  "numpy": "2.4.6",
+  "scikit-learn": "1.6.1",
+  "xgboost": "3.4.1",
+  "lightgbm": "4.6.0",
+  "tensorflow": "2.21.0",
+  "matplotlib": "3.10.0",
+  "seaborn": "0.13.2",
+  "gpu": "[PhysicalDevice(name='/physical_device:GPU:0', device_type='GPU')]"
+}

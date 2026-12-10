@@ -1,0 +1,17 @@
+Label,type,unique_rows,kept
+Botnet,Bot,736,True
+FTP-Patator,Brute Force,3972,True
+SSH-Patator,Brute Force,2961,True
+DDoS,DDoS,95144,True
+DoS Hulk,DoS,158468,True
+DoS GoldenEye,DoS,7567,True
+DoS Slowloris,DoS,3859,True
+DoS Slowhttptest,DoS,1740,True
+Infiltration,EXCLUDED,36,False
+Heartbleed,EXCLUDED,11,False
+BENIGN,Normal,1432904,True
+Infiltration - Portscan,PortScan,6026,True
+Portscan,PortScan,1572,True
+Web Attack - Brute Force,Web Attack,73,False
+Web Attack - XSS,Web Attack,18,False
+Web Attack - SQL Injection,Web Attack,13,False
